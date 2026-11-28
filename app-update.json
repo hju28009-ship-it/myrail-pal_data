@@ -5,5 +5,5 @@
   "sha256": "683a9db94ba72d995604a4ded508a499a5896623935011dd715d75171ae4f4a0",
   "notes": "xcrew 로그인 오류 수정, 월간 승무계획에서 지난달, 다음달 이동.",
   "minVersionCode": 1,
-  "disabled": true
+  "disabled": false
 }
