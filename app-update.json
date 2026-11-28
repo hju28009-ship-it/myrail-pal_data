@@ -2,7 +2,7 @@
   "versionCode": 4,
   "versionName": "2.2",
   "apkUrl": "https://github.com/hju28009-ship-it/myrail-pal_data/releases/download/v2.2/myrail-pal-v4.apk",
-  "sha256": "683A9DB94BA72D995604A4DED508A499A5896623935011DD715D75171AE4F4A0",
+  "sha256": "683a9db94ba72d995604a4ded508a499a5896623935011dd715d75171ae4f4a0",
   "notes": "xcrew 로그인 오류 수정, 월간 승무계획에서 지난달, 다음달 이동.",
   "minVersionCode": 1,
   "disabled": true
